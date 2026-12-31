@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Paketversion 1.7.0, gleichlautend mit dem Fin3000.com-Plugin für Claude und ChatGPT. Serveradresse, Anmeldung und Einrichtung sind gegenüber 1.6.2 unverändert.
+
 - Die Anleitung für GitHub Copilot in VS Code verwendet den Markennamen Fin3000.com.
 
 - Die Beschreibung zeigt, wie ein KI-Agent über MCP Belege zuordnet, nach DATEV bucht und die Umsatzsteuer-Voranmeldung für den ELSTER-Versand vorbereitet.
